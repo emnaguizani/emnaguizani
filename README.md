@@ -3,10 +3,10 @@
 **Software Engineering student** specializing in **Cloud Computing** at Esprit School of Engineering (Tunis).
 I build and deploy cloud-native, data-driven applications: from the API to the Kubernetes cluster.
 
-- ☁️ Cloud & DevOps: Kubernetes, Helm, Terraform, Ansible, OpenStack, CI/CD
-- 📊 Data & AI: Python, Scikit-learn, XGBoost, Power BI
-- 💻 Full-stack: Django, FastAPI, Spring Boot, React, Angular, Next.js
-- 🔎 Open to internship and junior opportunities
+-  Cloud & DevOps: Kubernetes, Helm, Terraform, Ansible, OpenStack, CI/CD
+-  Data & AI: Python, SQL, Power BI (DAX, Power Query), XGBoost, predictive modeling
+-  Full-stack: Django, FastAPI, Spring Boot, React, Angular, Next.js
+-  Open to internship and junior opportunities
 
 ###  Tech Stack
 
