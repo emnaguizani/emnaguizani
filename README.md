@@ -33,20 +33,26 @@ I build and deploy cloud-native, data-driven applications: from the API to the K
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 
 **Data & AI**
-![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-F2C811?logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?logoColor=white)
+![Random Forest](https://img.shields.io/badge/Random_Forest-2E7D32)
+![K--Means](https://img.shields.io/badge/K--Means-6A1B9A)
+![KNN](https://img.shields.io/badge/KNN-00838F)
+![Forecasting](https://img.shields.io/badge/Forecasting-EF6C00)
+![Data Visualization](https://img.shields.io/badge/Data_Visualization-C2185B)
 
-###  Featured Projects
+### 🚀 Featured Projects
 
 | Project | What it does | Stack |
 |---|---|---|
-| [Private Cloud & Kubernetes] | Private cloud with 8 OpenStack services, Kubernetes cluster automated with Ansible, monitored with Prometheus/Grafana | OpenStack · Ansible · K8s · Grafana |
-| [Thesis Defense Scheduler] | Automated jury assignment for 200+ defenses (hours → seconds), CI/CD cut releases from 30 to under 5 min | Django · React · OR-Tools · Docker · Helm |
-| [ML Student Analytics](https://github.com/adem-fennani/stratus-ml) | Performance & dropout-risk prediction on ~8,000 students, 89% accuracy, with interactive dashboards | FastAPI · Next.js · XGBoost · Scikit-learn |
-| [Fitness & Wellness Platform](https://github.com/Mustapha-who/Grinta-springboot) | Full-stack platform with ML-based recommendations and role-based access | Spring Boot · Angular · ML |
+| **Private Cloud & Kubernetes** | Private cloud with 8 OpenStack services, Kubernetes cluster automated with Ansible, monitored with Prometheus/Grafana | OpenStack · Ansible · K8s · Grafana |
+| **Thesis Defense Scheduler** *(private, internship)* | Automated jury assignment for 200+ defenses (hours → seconds), CI/CD cut releases from 30 to under 5 min | Django · React · OR-Tools · Docker · Helm |
+| [ML Student Analytics](https://github.com/adem-fennani/stratus-ml) *(team project)* | Performance & dropout-risk prediction on ~8,000 students, 89% accuracy, with interactive dashboards | FastAPI · Next.js · XGBoost · Scikit-learn |
+| [Fitness & Wellness Platform](https://github.com/Mustapha-who/Grinta-springboot) *(team project)* | Full-stack platform with ML-based recommendations and role-based access | Spring Boot · Angular · ML |
 
 ###  Contact
 
